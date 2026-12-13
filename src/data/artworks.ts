@@ -771,7 +771,7 @@ export const ARTWORKS: Artwork[] = [
   {
     id: 100,
     title: "Fresque Village Flayosc",
-    description: "Fresque représentant le village de Flayosc, son église et ses oliviers, entourée de boules de pétanque.",
+    description: "Fresque représentant le village de Flayosc, son église et ses oliviers.",
     category: "Fresque",
     technique: null,
     dimensions: null,
