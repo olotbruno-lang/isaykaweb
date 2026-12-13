@@ -188,7 +188,7 @@ export default function Commande() {
                       <input id={f.id} name={f.id} placeholder={f.ph} className={inputCls} />
                     </div>
                   ))}
-                  <div className="col-span-2">
+                  <div className="sm:col-span-2">
                     <label htmlFor="desc" className={labelCls}>Description du projet *</label>
                     <textarea id="desc" name="desc" required rows={4} placeholder="Décrivez votre projet, ambiance souhaitée, couleurs, références…" className={inputCls + ' resize-y'} />
                   </div>
