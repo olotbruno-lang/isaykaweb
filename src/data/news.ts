@@ -12,6 +12,16 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: 14,
+    title: "Live painting – Octobre Rose à Flayosc",
+    description: "Live painting sur la place de Flayosc pour Octobre Rose.",
+    image: "/images/news/live-painting-flayosc-octobre-rose.jpg",
+    eventDate: null,
+    location: "Place de Flayosc, Flayosc",
+    badge: "Live Painting",
+    section: 'news',
+  },
+  {
     id: 13,
     title: "Exposition Édition Octobre Rose",
     description: "Vernissage dimanche 25 octobre à 18h. Exposition du 25 au 31 octobre, de 10h à 12h et de 15h à 18h.",
