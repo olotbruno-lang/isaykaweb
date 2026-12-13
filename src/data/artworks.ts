@@ -768,6 +768,42 @@ export const ARTWORKS: Artwork[] = [
     isAvailable: true,
     visible: true
   },
+  {
+    id: 100,
+    title: "Fresque Village Flayosc",
+    description: "Fresque représentant le village de Flayosc, son église et ses oliviers, entourée de boules de pétanque.",
+    category: "Fresque",
+    technique: null,
+    dimensions: null,
+    year: null,
+    image: "/images/fresque_village_flayosc_1797155782.jpeg",
+    isAvailable: null,
+    visible: true
+  },
+  {
+    id: 101,
+    title: "Fresque Pétanque Flayosc",
+    description: "Fresque « La pétanque Flayosc » aux tons jaunes et touches de graffiti.",
+    category: "Fresque",
+    technique: null,
+    dimensions: null,
+    year: null,
+    image: "/images/fresque_petanque_flayosc_1797155782.jpeg",
+    isAvailable: null,
+    visible: true
+  },
+  {
+    id: 102,
+    title: "Customisation Barils Sushi",
+    description: "Customisation de barils pour un restaurant de sushi à Flayosc.",
+    category: "Customisation",
+    technique: null,
+    dimensions: null,
+    year: null,
+    image: "/images/customisation_barils_sushi_1797155782.jpeg",
+    isAvailable: null,
+    visible: true
+  },
 ]
 
 export const CATEGORIES = ['Tous', 'Art Urbain', 'Peintures', 'Pop Art', 'Patrimoine', 'Nature', 'Customisation', 'Carosserie', 'Fresque', 'Octobre Rose'] as const
