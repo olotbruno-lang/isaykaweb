@@ -206,10 +206,6 @@ section:not(#hero) {
   background-color: rgba(245,240,232,0.97) !important;
 }
 
-[data-theme="light"] #hero {
-  background-color: #FE98C7 !important;
-}
-
 [data-theme="light"] .artwork-card {
   color: #f0ebe3;
 }

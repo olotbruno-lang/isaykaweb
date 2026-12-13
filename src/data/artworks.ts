@@ -69,26 +69,14 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/img_4218_1758275099071.jpg",
-    isAvailable: null,
-    visible: true
-  },
-  {
-    id: 15,
-    title: "Toile Moderne",
-    description: "Peinture contemporaine aux couleurs \u00e9clatantes",
-    category: "Peintures",
-    technique: null,
-    dimensions: null,
-    year: null,
-    image: "/images/bd5ce750-4d2c-47c6-8512-77b8cfe279b6_1758287584536.jpeg",
-    isAvailable: false,
+    isAvailable: true,
     visible: true
   },
   {
     id: 17,
     title: "Nature Urbaine",
     description: "Fusion entre \u00e9l\u00e9ments naturels et urbains",
-    category: "Nature",
+    category: "Fresque",
     technique: null,
     dimensions: null,
     year: null,
@@ -166,30 +154,6 @@ export const ARTWORKS: Artwork[] = [
     year: null,
     image: "/images/img_4256_1758287584537.jpeg",
     isAvailable: false,
-    visible: true
-  },
-  {
-    id: 41,
-    title: "Naruto Street",
-    description: "Lettrage graffiti vibrant avec tentacules",
-    category: "Pop Art",
-    technique: null,
-    dimensions: "30x20cm",
-    year: null,
-    image: "/images/img_5152_1764234158212.jpeg",
-    isAvailable: true,
-    visible: true
-  },
-  {
-    id: 43,
-    title: "Who Knows?",
-    description: "Lettrage graffiti explosif aux couleurs vives",
-    category: "Peintures",
-    technique: null,
-    dimensions: "21x33cm",
-    year: null,
-    image: "/images/img_5158_1764234158212.jpeg",
-    isAvailable: true,
     visible: true
   },
   {
@@ -313,18 +277,6 @@ export const ARTWORKS: Artwork[] = [
     visible: true
   },
   {
-    id: 56,
-    title: "Tiki urbain",
-    description: "Masque tiki \u00e0 l'expression intense et tags color\u00e9s",
-    category: "Peintures",
-    technique: null,
-    dimensions: "30x30cm",
-    year: null,
-    image: "/images/20383549-eb9f-4b4f-b610-1ad6124cb3b0_1764233974675.jpeg",
-    isAvailable: false,
-    visible: true
-  },
-  {
     id: 57,
     title: "Espadon urbain",
     description: "Espadon recouvert de tags et graffitis color\u00e9s.",
@@ -345,18 +297,6 @@ export const ARTWORKS: Artwork[] = [
     dimensions: "40x40cm",
     year: null,
     image: "/images/img_5153_1764234158212.jpeg",
-    isAvailable: true,
-    visible: true
-  },
-  {
-    id: 59,
-    title: "Why not",
-    description: "S\u00e9rie graffiti autour des questions. Composition dynamique.",
-    category: "Peintures",
-    technique: null,
-    dimensions: "30x30cm",
-    year: null,
-    image: "/images/img_5159_1764234158212.jpeg",
     isAvailable: true,
     visible: true
   },
@@ -525,7 +465,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: "30x30cm",
     year: null,
     image: "/images/img_9242_1779789407983.jpeg",
-    isAvailable: true,
+    isAvailable: false,
     visible: true
   },
   {
@@ -681,7 +621,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: "30x40cm",
     year: null,
     image: "/images/far_breton_1789658455.jpeg",
-    isAvailable: true,
+    isAvailable: false,
     visible: true
   },
   {
@@ -777,7 +717,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/octobre_rose_1_1792262581.jpeg",
-    isAvailable: null,
+    isAvailable: true,
     visible: true
   },
   {
@@ -789,7 +729,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/octobre_rose_2_1792262581.jpeg",
-    isAvailable: null,
+    isAvailable: true,
     visible: true
   },
   {
@@ -801,7 +741,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/octobre_rose_3_1792262581.jpeg",
-    isAvailable: null,
+    isAvailable: true,
     visible: true
   },
   {
@@ -813,7 +753,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/octobre_rose_4_1792262581.jpeg",
-    isAvailable: null,
+    isAvailable: true,
     visible: true
   },
   {
@@ -825,7 +765,7 @@ export const ARTWORKS: Artwork[] = [
     dimensions: null,
     year: null,
     image: "/images/octobre_rose_5_1792262581.jpeg",
-    isAvailable: null,
+    isAvailable: true,
     visible: true
   },
 ]
